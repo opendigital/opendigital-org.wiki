@@ -18,3 +18,7 @@
 
 - AOM 2022 - https://aom.org/events/annual-meeting/future-annual-meetings 
 
+- Collective Intelligence - https://ci.acm.org/
+
+
+
