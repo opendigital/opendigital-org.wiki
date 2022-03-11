@@ -15,3 +15,6 @@
 - HICSS submission link - https://hicss.hawaii.edu/
 
 - ICIS 2022 - https://icis2022.aisconferences.org/submissions/call-for-papers/  - May 3rd 2022
+
+- AOM 2022 - https://aom.org/events/annual-meeting/future-annual-meetings 
+
