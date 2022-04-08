@@ -1,4 +1,4 @@
-#Agenda: 
+# Agenda: 
 
 Key Thema: 
 1. How can we better work as a group/team across projects?
