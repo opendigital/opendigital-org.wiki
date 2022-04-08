@@ -5,6 +5,9 @@
 2. How can we deal with dynamics, high workload, and stress? 
 3. How can we make sure we make BIG impact? 
 
+> Action items: 
+* People to join Vineet in the lab. 
+
 ## Administrative issues
 
 ### 0. Updates
