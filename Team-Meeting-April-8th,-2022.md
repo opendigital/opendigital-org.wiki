@@ -6,7 +6,13 @@
 3. How can we make sure we make BIG impact? 
 
 > Action items: 
-* People to join Vineet in the lab. 
+* People to join Vineet in the lab.
+* Request RCODI Team members to make use of the lab space in Young Hall.
+* Web cameras request raised with ECN. Need to follow-up for updates. 
+* RCODI name plate request also made. Stephanie will help us with this.
+* Reach out to members for any social get-togethers.
+* Vineet: make a new ppt in RCODI template for the next imp. presentation in 10 days
+* Harsha, Jia, Manthan: Anyone could share some ppt on IronHacks/own project for next team meeting.
 
 ## Administrative issues
 
