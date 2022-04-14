@@ -14,6 +14,7 @@
 
 ## Action items:
 * People to join Vineet in the lab.
+* Finish author profiles 
 * Reach out to members for any social get-togethers.
 * Vineet: make a new ppt in RCODI template for the next imp. presentation in 10 days
 * Harsha, Jia, Manthan: Anyone could share some ppt on IronHacks/own project for next team meeting.
@@ -21,8 +22,6 @@
 * Are we still interested in migrating from Box?
 
 ## Administrative issues
-* Website
-
 ### 0. Updates
 * Team Updates
 
