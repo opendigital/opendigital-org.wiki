@@ -32,7 +32,7 @@
 ## 3. Research and Learning
 * Presentations from students - Vineet and Dr. Sabine Brunswicker have important presentation on Monday! So feedback on weekend appreciated for slide creation! Vineet to give interim update
 * Sabine to share insights from talk at Northwestern NICOs: It is strongly recommended that people attend the seminar series
-![link to slides](https://app.box.com/s/vawzmtkig0m08wjrvf0cehuaut54l8on)
+[link to slides](https://app.box.com/s/vawzmtkig0m08wjrvf0cehuaut54l8on)
 
 ## 5. Software Dev/Github
 * Usage of Github - guides are on box in RCODI team folder
