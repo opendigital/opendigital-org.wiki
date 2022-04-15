@@ -41,7 +41,11 @@
 
 ## 7. Conferences/Presentations/Publications
 * Conference calendar: Make a wiki entry here! or add to google calendar of team
-* 
+* HCOMP
+* IC2C2
+* OIS
+* AOM
+* HICKS
 ## 8. Research Grants
 * Ironhacks grant June 2022 (Starting now please)
 * Music challenge: Meetings with donors (see website on music for change) Alejandro will be working on this. Humanities grant is due in June:
