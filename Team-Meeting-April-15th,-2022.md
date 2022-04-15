@@ -41,7 +41,7 @@
 
 ## 7. Conferences/Presentations/Publications
 * Conference calendar: Make a wiki entry here! or add to google calendar of team
-* HCOMP
+* HCOMP: https://www.humancomputation.com/ 
 * IC2C2
 * OIS
 * AOM
