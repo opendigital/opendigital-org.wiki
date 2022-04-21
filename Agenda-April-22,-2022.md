@@ -38,7 +38,7 @@
 * Usage of Github - guides are on box in RCODI team folder
 * Who takes ownership?
 ## 6. IronHacks
-* Grant deadline: June - Manthan and Harsha and Jia play a crucial role
+* Grant deadline: June - Manthan and Elizabeth and Jia play a crucial role
 ## 7. Conferences/Presentations/Publications
 * Conference calendar: Make a wiki entry here! or add to google calendar of team
 * HCOMP: https://www.humancomputation.com/
