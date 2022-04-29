@@ -9,10 +9,9 @@ Harsha, Jia, Manthan: Give a presentation on ironhacks if well prepared or prese
 * Manthan to give demo on ironhacks @manthan
 * people to aim for more professional communication
 ## 0. Updates
-New team members
-Welcome Chris!
-Action item for Prof. Brunswicker: connect crowdsourcing introduction to Chris through NLP
-Sabine's new affiliation with Northwestern University
+* New team members
+* Talk Greenstein 
+
 New projects
 # 1. Lab Management (Vineet) and other admin issues:
 * Cameras
