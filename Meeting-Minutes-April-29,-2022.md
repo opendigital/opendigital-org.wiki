@@ -33,12 +33,12 @@ New projects
 * Presentations from students - Vineet and Dr. Sabine Brunswicker have important presentation on Monday! So feedback on weekend appreciated for slide creation! Vineet to give interim update
 * Walked through updated graphs of presentation
 * Sabine to share insights from talk at Northwestern NICOs: It is strongly recommended that people attend the seminar series link to slides
-# 5. Software Dev/Github
+# 4. Software Dev/Github
 * Usage of Github - guides are on box in RCODI team folder
 * Who takes ownership?
-# 6. IronHacks
+# 5. IronHacks
 * Grant deadline: June - Manthan and Elizabeth and Jia play a crucial role
-# 7. Conferences/Presentations/Publications
+# 6. Conferences/Presentations/Publications
 * Conference calendar: Make a wiki entry here! or add to google calendar of team
 * HCOMP: https://www.humancomputation.com/
 * IC2C2
