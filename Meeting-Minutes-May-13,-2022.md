@@ -1,4 +1,3 @@
-# Today is the talk! 
 ## 0. Follow-up
 * Vineet: present again this week using the RCODI template (see box folder)
 Harsha, Jia, Manthan: Give a presentation on ironhacks if well prepared or present a paper review (well prepared with slides that are professional)
