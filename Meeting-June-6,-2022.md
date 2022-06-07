@@ -2,11 +2,17 @@
 * New meeting times
 * New team members (some have left) 
 * More professional and peer-based organizations:
-  * What are the goals of those meetings? 
+  * What are the goals of those meetings?
   * How can be better us the github wiki? (e.g. transferring major content from box there)
   * How can we use our RCODI team calendar to 1) schedule topics for presentations, 2) add grant deadline and conference submissions? [Calender](https://calendar.google.com/calendar/u/0?cid=Y2Q0Y3YzZGE0YjhmbjFwbXJpb3Yxc2xoaHNAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
+Conversations were had about calendars, and it was decided to have an outlook calendar. This is a shared Calendar that will allow everyone to edit. Please send us an email if you were not added to the calendar and you need to be added.
 * Organizational set-up for new members: Box access, google calendar addition, 
+Is anyone missing anything? 
 * Can we create issues after each meeting and assign people to implement them? 
+Decided during the meeting that Jia and Vineet will present next week on Monday June 13th. Each presentation will be around 15 minutes long and presentations will be uploaded online.
+Bryan will be presenting in two weeks.
+Christopher will present in three weeks.
+Please send Anna name of presentation and add it to the calendar.
 # 1. Lab Management (Vineet & Anna)
 * Who wants to use it?
 * Computers, lab tops, equippment. 
@@ -39,3 +45,11 @@
 # 9 . PhD Advisory Topics and Requirements and general publication guidelines:
 * Presentation of plan of study of Vineet and Manthan next week
 * Collection of common classes! 
+
+Other Updates:
+Alejandro working on Block Chain/Platform-meeting this week about research ideas
+Who still needs Box Access?
+Everyone needs to be added to the mailing list!
+OpenDigital Access Calendar-Sync Rcodi Calendar and Sync Conferences in Calendar
+If you have any conferences please send it in.
+
