@@ -45,11 +45,11 @@ New projects
 * AOM
 * HICKS
 Everyone PhD should take class on general research methods!
-# 8. Research Grants
+# 7. Research Grants
 * Ironhacks grant June 2022 (Starting now please)
 * Music challenge: Meetings with donors (see website on music for change) Alejandro will be working on this. Humanities grant is due in June: ! Page to proposal
 * Website/background of the Music Challenge website
-# 9 . PhD Advisory Topics and Requirements and general publication guidelines:
+# 8. PhD Advisory Topics and Requirements and general publication guidelines:
 * Discuss the publication goals of members of the team 1 publication per year min. - in coordination with Dr. Sabine Brunswicker** ** PhD students write a 3-paper dissertation: Each study represents a chapter in the thesis ** PhD and Master students should take a class on Research Methods - ** Plan of Study should be finalized within 1 year for PhD student and 6 months for Master students: Handbook provides guidance ## AI: Vineet to present next week
 
 # Notes
