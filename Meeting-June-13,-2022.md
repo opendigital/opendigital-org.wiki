@@ -5,7 +5,7 @@
 * More professional and peer-based organizations:
   * How can be better us the github wiki? (e.g. transferring major content from box there)
 # 1. Lab Management:
- *
+ * Anything important?
 # 2. Marketing/website
 * RCODI website: It is our face to the world
 * Site:
@@ -19,6 +19,7 @@
     * Need LegalAI project
 * We are updating and redesigning the entire website and updating Twitter
 # 3. Research and Learning
+ * Please add slides to OpenDigital Wiki after the meeting
 # 4. Software Dev/Github
 * Usage of Github - guides are on box in RCODI team folder: Should be transferred to this wiki 
 # 5. IronHacks
@@ -34,5 +35,4 @@
 * Presentation of plan of study of Vineet and Manthan next week
 * Collection of common classes! 
 # 9. Any More Updates?
-Please add slides to OpenDigital Wiki after the meeting
 # 10. Notes and Action Items
