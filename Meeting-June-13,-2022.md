@@ -36,3 +36,10 @@
 * Collection of common classes! 
 # 9. Any More Updates?
 # 10. Notes and Action Items
+ * Create Blog Posts that increase clicks
+  *Please send ones that you see in the news- Anna can type up the blog post, just requires information
+ * Improvements for UIUX will be added after the IronHacks Meeting
+ * Christopher has researching classes for hybrid situations-will be updating information later
+ *Please add Presentations to the Wiki
+ 
+
