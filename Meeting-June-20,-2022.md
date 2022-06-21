@@ -43,7 +43,7 @@ Also see the line of speakers and participants at the SFI workshop: [Event](http
 # 9. Any More Updates?
 # 10. Notes and Action Items
 
-#Minutes
+# Minutes
 ## Action Items
 * For the "presentations" folder:
    * Overview
@@ -51,7 +51,7 @@ Also see the line of speakers and participants at the SFI workshop: [Event](http
    * Link to pres
 * By EOW, we have the presentations filled for the next six weeks
 * Chris' BoE pres pushed to next week!
-* Bryan present structured lit review, highlight the prisma process being used 
+* Bryan present structured lit review, highlight the PRISMA process being used 
 
 ## Notes
 * Harsha, Bryan Purdue accounts deactivated. 
