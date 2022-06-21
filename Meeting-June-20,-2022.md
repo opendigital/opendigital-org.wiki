@@ -45,11 +45,10 @@ Also see the line of speakers and participants at the SFI workshop: [Event](http
 
 #Minutes
 ## Action Items
-For the "presentations" folder:
-* Overview
-* Summary
-* Link to pres
----
+* For the "presentations" folder:
+   * Overview
+   * Summary
+   * Link to pres
 * By EOW, we have the presentations filled for the next six weeks
 * Chris' BoE pres pushed to next week!
 * Bryan present structured lit review, highlight the prisma process being used 
@@ -58,8 +57,4 @@ For the "presentations" folder:
 * Harsha, Bryan Purdue accounts deactivated. 
 * Bryan: as we work on org of our website, we show what we've done to the world! 
 * Presentation from Christopher
-
-
-
-
-be aware of the impact factor in lit reviews
+* Be aware of the impact factor in lit reviews
