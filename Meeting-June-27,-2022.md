@@ -34,3 +34,17 @@ Also see the line of speakers and participants at the SFI workshop: [Event](http
 # 10. Notes and Action Items
 
 # Minutes
+* Need to ramp up OSS project on RCODI side
+* 2 potential new students
+* Add Chris to GH username: crashidian
+* Be sure to update the presentation queue!!!!!
+* Jia presented
+* Start on IH proposal
+* Manthan to demo IH as user and admin
+* Should use the computational opportunities we have at hand
+
+
+
+
+
+
