@@ -43,4 +43,12 @@
  * Improvements for UIUX will be added after the IronHacks Meeting
  * Christopher has researching classes for hybrid situations-will be updating information later
  *Please add Presentations to the Wiki
+
+
+## Action Items for next week!
+* Jia + Vineet to look over agenda/presentations
+* Vineet to present
+* Manthan + Vineet to present plan of study
+* Bryan to update pres + share 
+
  
