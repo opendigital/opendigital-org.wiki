@@ -50,5 +50,3 @@
 * Vineet to present
 * Manthan + Vineet to present plan of study
 * Bryan to update pres + share 
-
- 
