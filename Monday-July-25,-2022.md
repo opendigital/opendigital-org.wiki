@@ -20,8 +20,7 @@
 
 * Website/background of the Music Challenge website
 # 8. PhD Advisory Topics and Requirements and general publication guidelines:
-* Presentation of plan of study of Vineet and Manthan next week
-* Collection of common classes! 
+
 # 9. Any More Updates?
 # 10. Notes and Action Items
 
