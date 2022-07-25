@@ -1,7 +1,8 @@
 ## 0. Updates: 
 
 # 1. Lab Management:
- * Anything important?
+ * Access to towers for both Jia and Vineet. 
+
 # 2. Marketing/website
 
 # 3. Research and Learning
