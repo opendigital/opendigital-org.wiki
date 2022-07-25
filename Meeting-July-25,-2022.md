@@ -18,7 +18,6 @@
 # 7. Research Grants
 
 
-* Website/background of the Music Challenge website
 # 8. PhD Advisory Topics and Requirements and general publication guidelines:
 
 # 9. Any More Updates?
