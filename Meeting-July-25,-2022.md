@@ -6,6 +6,7 @@
 
 # 3. Research and Learning
 * Please add slides to OpenDigital Wiki after the meeting
+* Please add title of presentations to GitHub presentations folder. 
 
 # 4. Software Dev/Github and other tools? 
 
