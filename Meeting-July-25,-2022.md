@@ -32,6 +32,8 @@
 * Plan of Study presentations overdue! Jia, Manthan, Vineet! No later than next week 
 
 # 9. Any More Updates?
+* Shatayu's research update
+
 # 10. Notes and Action Items
 
 * Jia and Shatayu to present on 1st of August 
