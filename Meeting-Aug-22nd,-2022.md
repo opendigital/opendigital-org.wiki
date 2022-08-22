@@ -8,11 +8,15 @@
 
 # 1. Lab Management:
 
-* Move our team meetings to 10 am on Monday’s
+* Move our team meetings to another time. Rahul will coordinate with Dr. Brunswicker
+* ECN to help setting up desktop for students using the lab
+
+* Task force lab management/managing tower and big screen
 
 # 2. Marketing/website
 
-* New person in charge will be Rahul and we can all work together to assist him
+* There will be a task force, and Rahul will lead the effort
+* Task force Business Development/Outreach 
 
 # 3. Research and Learning
 
