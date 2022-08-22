@@ -37,5 +37,7 @@
 
 # 9. Any More Updates?
 
+Christopher will be on campus, so Prof. Sabine would like to use this opportunity to meet with him and others in person. It will be Thursday afternoon between 1 and 4 pm
+
 
 # 10. Notes and Action Items
