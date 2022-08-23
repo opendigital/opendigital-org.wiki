@@ -34,6 +34,7 @@ _ Jia and Manthan to give update!
 
 
 # 6. Conferences/Presentations/Publications
+- HCOMP paper 
 
 
 # 7. Research Grants
