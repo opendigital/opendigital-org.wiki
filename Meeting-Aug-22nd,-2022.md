@@ -20,13 +20,17 @@
 
 # 3. Research and Learning
 
-* Anyone sharing? 
+* Scheduled presentation: Please be prepared to present and share your material in advance!
+
+* Process not working: Social accountability?
 
 # 4. Software Dev/Github and other tools? 
 
 - Harsha will introduce the process of making a pull request, and standard practices in software engineering
 
 # 5. IronHacks
+
+_ Jia and Manthan to give update! 
 
 
 # 6. Conferences/Presentations/Publications
@@ -41,7 +45,7 @@
 
 # 9. Any More Updates?
 
-Christopher will be on campus, so Prof. Sabine would like to use this opportunity to meet with him and others in person. It will be Thursday afternoon between 1 and 4 pm
+In person meeting with Christopher! 
 
 
 # 10. Notes and Action Items
