@@ -6,6 +6,11 @@
 
 - Sahithi - new student in the interdisciplinary cybersecurity program
 
+Action items: 
+
+1) Get a calendar for all classes
+
+
 # 1. Lab Management:
 
 * Move our team meetings to another time. Rahul will coordinate with Dr. Brunswicker
