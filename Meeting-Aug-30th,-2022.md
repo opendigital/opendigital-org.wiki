@@ -6,7 +6,7 @@ Sahithi - new student in the interdisciplinary cybersecurity program
 
 # Action items:
 
-Get a calendar for all classes
+Please fill in the calendar for all your classes
 1. Lab Management:
 Move our team meetings to Tuesday 8 pm 
 
