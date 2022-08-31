@@ -4,7 +4,7 @@ Rahul - support the IronHacks program/business development.
 
 Sahithi - new student in the interdisciplinary cybersecurity program
 
-# Action items:
+# 1. Lab Management
 
 Please fill in the calendar for all your classes
 
