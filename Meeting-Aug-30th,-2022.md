@@ -33,6 +33,9 @@ Process not working: Social accountability?
 
 # 7. Research Grants
 # 8. PhD Advisory Topics and Requirements and general publication guidelines:
+
+- Manthan presented plan of study
+
 # 9. Any More Updates?
 
 # 10. Notes and Action Items
