@@ -12,6 +12,8 @@ Move our team meetings to Tuesday 8 pm
 
 ECN to help setting up desktop for students using the lab
 
+Sahithi shared her issue on the tower
+
 Task force lab management/managing tower and big screen
 
 # 2. Marketing/website
@@ -25,6 +27,7 @@ Process not working: Social accountability?
 # 4. Software Dev/Github and other tools?
 
 # 5. IronHacks
+- Manthan spoke about issue he is facing with IronHacks setup
 
 # 6. Conferences/Presentations/Publications
 
