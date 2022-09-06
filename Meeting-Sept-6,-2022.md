@@ -9,7 +9,11 @@ There will be a task force, and Rahul will lead the effort
 Task force Business Development/Outreach
 
 # 3. Research and Learning
-Scheduled presentation: Jia will give a short presentation
+
+Scheduled presentation: 
+Christopher will present new RCODI/IH signature for email
+Jia will give a short presentation on GMM
+
 
 # 4. Software Dev/Github and other tools?
 
