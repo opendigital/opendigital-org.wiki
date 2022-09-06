@@ -11,8 +11,8 @@ Task force Business Development/Outreach
 # 3. Research and Learning
 
 Scheduled presentation: 
-Christopher will present new RCODI/IH signature for email
-Jia will give a short presentation on GMM
+* Christopher will present new RCODI/IH signature for email
+* Jia will give a short presentation on GMM
 
 
 # 4. Software Dev/Github and other tools?
