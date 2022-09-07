@@ -4,16 +4,24 @@
 
 * Update on new professors collaborating - Britney 
 
-Action items: Get Britney access to the tower. 
+Action items: 
+
+* Get Britney access to the tower. 
+* Get static IP address
+
 
 # 2. Marketing/website
-There will be a task force, and Rahul will lead the effort
-Task force Business Development/Outreach
+* Christopher will present new RCODI/IH signature for email
+
+Potential topics for post: 
+
+* Collaboration with DWD ( IronHacks blog to be updated )
+* postdoctoral fellowship 
+* talk at Oxford by Dr. Brunswicker
 
 # 3. Research and Learning
 
 Scheduled presentation: 
-* Christopher will present new RCODI/IH signature for email
 * Jia will give a short presentation on GMM
 
 
