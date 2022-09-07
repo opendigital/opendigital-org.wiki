@@ -4,6 +4,8 @@
 
 * Update on new professors collaborating - Britney 
 
+Action items: Get Britney access. 
+
 # 2. Marketing/website
 There will be a task force, and Rahul will lead the effort
 Task force Business Development/Outreach
