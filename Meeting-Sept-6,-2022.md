@@ -35,6 +35,9 @@ Scheduled presentation:
 * Volunteers Joining 
 * Marketing Materials 
 
+Action items: 
+* Hack the Recovery for IronHacks blog 
+
 # 6. Conferences/Presentations/Publications
 
 # 7. Research Grants
