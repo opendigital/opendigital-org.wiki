@@ -4,7 +4,7 @@
 
 * Update on new professors collaborating - Britney 
 
-Action items: Get Britney access. 
+Action items: Get Britney access to the tower. 
 
 # 2. Marketing/website
 There will be a task force, and Rahul will lead the effort
