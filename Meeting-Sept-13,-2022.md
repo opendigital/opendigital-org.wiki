@@ -22,6 +22,12 @@ Potential topics for post:
 * Volunteers Joining 
 * Marketing Materials 
 
+* Manthan to present slide deck shared with CS department 
+
+* Manthan to present progress with IronHacks 
+
+* Rahul will do presentations on progress. 
+
 
 # 6. Conferences/Presentations/Publications
 
