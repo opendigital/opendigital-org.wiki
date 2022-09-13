@@ -2,6 +2,8 @@
 
 # 1. Lab Management
 
+Azka - new intern joining. 
+
 # 2. Marketing/website
 
 Potential topics for post: 
