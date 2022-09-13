@@ -2,10 +2,6 @@
 
 # 1. Lab Management
 
-
-Action items: 
-
-
 # 2. Marketing/website
 
 Potential topics for post: 
