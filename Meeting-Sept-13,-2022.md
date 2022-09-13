@@ -6,7 +6,7 @@
 
 Potential topics for post: 
 
-* Collaboration with DWD ( IronHacks blog to be updated )
+* Collaboration with DWD 
 * postdoctoral fellowship 
 * talk at Oxford by Dr. Brunswicker
 
