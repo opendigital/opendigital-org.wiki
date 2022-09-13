@@ -14,6 +14,11 @@ Potential topics for post:
 
 # 3. Research and Learning
 
+Jia to present methodologies used on research with videos - 
+
+First video -> https://www.showme.com/sh?h=IfKL5vc
+Second video -> https://www.showme.com/sh?h=ctNyEls
+
 # 4. Software Dev/Github and other tools?
 
 # 5. IronHacks
