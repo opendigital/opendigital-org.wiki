@@ -33,6 +33,8 @@ Potential topics for post:
 
 # 6. Conferences/Presentations/Publications
 
+- Christopher will present conferences that he has found 
+
 # 7. Research Grants
 
 # 8. PhD Advisory Topics and Requirements and general publication guidelines:
