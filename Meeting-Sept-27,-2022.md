@@ -4,6 +4,8 @@ Guest Today -
 
 # 1. Lab Management
 
+* Key-based access for lab 
+
 # 2. Marketing/website
 
 # 3. Research and Learning
