@@ -24,4 +24,6 @@ Guest Today -
 
 # 9. Any More Updates?
 
+Satyam won an award in data science
+
 # 10. Notes and Action Items
