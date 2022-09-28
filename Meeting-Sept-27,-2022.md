@@ -1,12 +1,19 @@
 # 0. Updates:
 
-Guest Today - 
+Introducing: CIO of CTO Devision at AOM: Sameer Borwanker, PhD Student in Krannert 
+
+Discussion of open issues: 
+# Issue 5 and 6
+# Additional issues to be created: Entries on how to handle tower access (based on issue #5) 
 
 # 1. Lab Management
 
-* Key-based access for lab 
+* Key-based access for lab (see issue) 
 
 # 2. Marketing/website
+
+Demonstration on how to create a blog entry (Jia)
+
 
 # 3. Research and Learning
 
@@ -17,8 +24,11 @@ Guest Today -
 * IRB 
 * Development Tasks 
 * Finalize Survey
+* Discussion on how to integrate Hub into Server! Discussion on workflow 
 
 # 6. Conferences/Presentations/Publications
+
+* Update on conferences coming up: 
 
 # 7. Research Grants
 
