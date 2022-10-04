@@ -20,9 +20,17 @@
 
 * Update on physical meetings at lab! Who is using it! When are meetings scheduled? When can we invite a professor to come? 
 
+*Notes and Action items*
+[PLease add notes here]
+
 # 2. Marketing/website
 
 * Issues on post not showing in order! https://rcodi.org/
+
+* Upcoming posts this week [should lead to individual issues on rcodi blog]: 
+   * Job posting 
+   * Post that Sabine will present work at Oxford
+   * Posts series on ironhacks (see older posts): People want to hear about cool data and code - can we use our tutorials to get traction?
 
 * Task force on hugo: Jia, Manthan, Sabine, Rahul
 
@@ -30,7 +38,10 @@
 
 * CI Ironhacks and color scheme
 
-* RCODI twitter and ironhacks bot! Who will handle it?  
+* RCODI twitter and ironhacks bot! Who will handle it?
+
+*Notes and Action items*
+[PLease add notes here]  
 
 # 3. Research and Learning
 
@@ -39,17 +50,28 @@
 
 * Presentations next week? Who presents a paper: Manthan? Stackoverflow review? 
 
+*Notes and Action items*
+[PLease add notes here]
+
 # 4. Software Dev/Github and other tools?
 
-* Workflow for server, and presentation of results (project 
+* Workflow for server, and presentation of results (project OSS supply-chain)
+
+*Notes and Action items*
+[PLease add notes here]
 
 # 5. IronHacks
 
-* Demos to be scheduled! Who can help spreading the word? 
+* Demos to be scheduled! Who can help spread the word? 
+
+*Notes and Action items*
+[PLease add notes here]
 
 # 6. Conferences/Presentations/Publications
 
 * review of conference calendar! 
+
+* Sabine wrote book chapter for newest book by Henry Chesbrough, including IronHacks! 
 
 # 7. Research Grants
 
