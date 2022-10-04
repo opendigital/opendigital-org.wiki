@@ -1,6 +1,17 @@
-# 0. Updates:
+# 0. Updates/General management:
+
+* New professor has joined MS teams: Please welcome here. She will join soon for a talk.
+* review of open and closed issues that are esential:
+  #17: https://github.com/opendigital/opendigital-org/issues/17
+* Presentation schedule ?? https://github.com/opendigital/opendigital-org/issues/12
+* Setting up a github project 
+* Making sure there is one person taking notes and adding issues
 
 # 1. Lab Management
+
+* New access rights: Group rcodi, people added to sudo group: Jia 
+
+#17: https://github.com/opendigital/opendigital-org/issues/17
 
 # 2. Marketing/website
 
