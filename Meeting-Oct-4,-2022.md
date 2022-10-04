@@ -4,6 +4,8 @@
 
 # 2. Marketing/website
 
+* Issues on post not showing in order 
+
 # 3. Research and Learning
 
 # 4. Software Dev/Github and other tools?
