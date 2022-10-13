@@ -2,8 +2,6 @@
 
 - Guest speaker today presenting AOM paper 
 
-*Notes and Action items*
-
 # 1. Lab Management
 
 
