@@ -3,7 +3,7 @@
 - Why no meeting when I was in UK?
 - What makes us a team? Why are we meeting at 8 pm if Bryan is not showing up? 
 - My talk at Oxford: see [here](https://www.oxfordmartin.ox.ac.uk/people/doyne-farmer/)
-_ Review of open issues! 
+- Review of open issues! 
 
 # 1. Lab Management
 - Still solving the keybased access to tower?
