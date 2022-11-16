@@ -26,6 +26,8 @@ Here are two pages I want you to look at: https://lims.ac.uk/ https://engineerin
 * We have invites to present Ironhacks papers in Europe in Spring - Jia, Manthan, Harsha
 * Who is updating the list of journals to target? 
 * Did you review our ssrn account? We can also use arxiv and socialaxiv! 
+https://pubsonline-informs-org.ezproxy.lib.purdue.edu/page/isre/calls-for-papers
+
 
 # 4. IronHacks
 
