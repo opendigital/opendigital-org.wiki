@@ -10,12 +10,11 @@ _ Organization for Bigquery: Updates?
 _ Using BigQuery for computational task I am running with Satyam! 
 
 # 2. Marketing/website
-_ Upcoming visit of Stephen Wright
-_ Upcoming visit/meeting with our EVPR: Theresa Mayer
-_ Why did posting not happen? Who can take leadership?
+_ Upcoming visit/meeting with our EVPR: Theresa Mayer: December 2, 2022
+_ Meeting with the Dean: Nov 30, 2022
+_ Update of website is needed? First thing: Brainstorming of vision/mission statement
 _ Can we solve one small task together today? Fixing the zotero integration? 
 
-Here are two pages I want you to look at: https://lims.ac.uk/ https://engineering.purdue.edu/ICON
 
 * Upcoming posts this week [should lead to individual issues on rcodi blog]: 
    * Post that Sabine will present work at Oxford
@@ -23,10 +22,9 @@ Here are two pages I want you to look at: https://lims.ac.uk/ https://engineerin
 
 
 # 3. Research and Learning
-* Updates? Who is working on a paper? Who is reading a paper? Who is running an experiment? What is the submission deadline you are targeting with me? AOM or ACM in January? 
-* We have invites to present Ironhacks papers in Europe in Spring - Jia, Manthan, Harsha
-* Who is updating the list of journals to target? 
-* Did you review our ssrn account? We can also use arxiv and socialaxiv! 
+* AOM and ACM: Targets for a conference paper Jan 10 and 15, 2023
+* Software Mining Conference: https://conf.researchr.org/home/msr-2023
+* Special issue to watch:  
 https://pubsonline-informs-org.ezproxy.lib.purdue.edu/page/isre/calls-for-papers
 
 
