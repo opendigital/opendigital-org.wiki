@@ -2,6 +2,7 @@
 
 - Introducing a new volunteer
 - Brainstorming: Vision of RCODI/Mission statement
+  https://docs.google.com/document/d/1igWf63fR7gi6JEY-XILnKUNNw1ukKOUCx5OEdI1I_xk/edit
 
 # 1. Lab Management
 - Still solving the keybased access to tower?
