@@ -27,11 +27,17 @@ _ Can we solve one small task together today? Fixing the zotero integration? (th
 * Special issue to watch:  
 https://pubsonline-informs-org.ezproxy.lib.purdue.edu/page/isre/calls-for-papers
 * Status of papers for submissions:
-- Chris
-- Jia
-- Sahithi
+Chris
+Jia
+Sahithi
 
+Finals and holidays are coming up so plan accordingly for peer reviews and final reviews by RCODI team mates and leadership. Some people may not have access to their devices or would be checked out. 
 
 # 4. IronHacks
 
 * We need EVERYBODY to recruit
+
+# 5. Winter Break
+
+* Who will be around during the winter holiday break
+* Will there be meetings
