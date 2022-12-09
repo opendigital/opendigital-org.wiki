@@ -9,5 +9,7 @@
 
 ## Ironhacks
 * Met with few professors to get more engagement and possible sponsors
-* 1 page marketing to get companies interested or donate (Also clean up websites)
+* 1 page marketing write-up to get companies interested or donate (Also clean up websites)
+* Marketing slide deck (1 slide to highlight benefits for donors)
 * Send slide deck to Moody's (Add contact info as last slide) (Needs to be finished tonight)
+
