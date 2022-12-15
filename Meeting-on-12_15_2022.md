@@ -1,3 +1,3 @@
 ***Presentation***
 
-- Jia will be presenting 
+- Jia and Christopher will be presenting 
