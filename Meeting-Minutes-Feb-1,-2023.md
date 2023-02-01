@@ -7,6 +7,7 @@ Standard Meeting Time - 9:30 am Wednesday
 
 # 2. Marketing/website
 
+Update Zotero on website
 
 # 3. Research and Learning
 
