@@ -3,7 +3,7 @@ Introduction of New Student - Jasmine
 
 # 1. Lab Management
 
-Standard Meeting Time - 9:30 am Wednesday 
+*Standard Meeting Time - 9:30 am Wednesday 
 
 # 2. Marketing/website
 
