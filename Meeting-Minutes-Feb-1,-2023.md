@@ -3,10 +3,10 @@ Introduction of New Student - Jasmine
 
 # 1. Lab Management
 
-Fix Meeting Time 
+Standard Meeting Time - 9:30 am Wednesday 
 
 # 2. Marketing/website
-There will be a task force, and Jasmine will lead the effort 
+
 
 # 3. Research and Learning
 
