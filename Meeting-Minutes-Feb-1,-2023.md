@@ -19,7 +19,9 @@ Share thoughts on what can be improved on RCODI Website.
 - Christopher should send calendar invitations of conferences.
 - Everyone should work on their plan of study with Dr. Brunswicker.
 - Jasmine will collect thoughts on updating the RCODI blog.
-- Work on grants, Jia & Manthan,
+- Work on grants, Jia & Manthan.
+- Ask for review from Howard for IronHacks updated slides.
+- Prepare for award ceremony - IronHacks.
 
 # 5. IronHacks
 
