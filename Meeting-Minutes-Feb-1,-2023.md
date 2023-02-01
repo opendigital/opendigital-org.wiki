@@ -15,6 +15,11 @@ Share thoughts on what can be improved on RCODI Website.
 
 
 # 4. Software Dev/Github and other tools?
+- Get access to Jasmine with Adobe suite, and laptop. (with ECN)
+- Christopher should send calendar invitations of conferences.
+- Everyone should work on their plan of study with Dr. Brunswicker.
+- Jasmine will collect thoughts on updating the RCODI blog.
+- Work on grants, Jia & Manthan,
 
 # 5. IronHacks
 
