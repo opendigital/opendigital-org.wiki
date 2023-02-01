@@ -8,6 +8,8 @@ Standard Meeting Time - 9:30 am Wednesday
 # 2. Marketing/website
 
 Update Zotero on website
+Slides of presentation: for RCODI & IronHacks. (Jasmine & Christopher)
+Share thoughts on what can be improved on RCODI Website. 
 
 # 3. Research and Learning
 
