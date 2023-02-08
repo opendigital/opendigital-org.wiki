@@ -9,6 +9,7 @@
 # 4. Software Dev/Github and other tools?
 
 # 5. IronHacks
+* Update on Slides for Aarhus workshop
 
 # 6. Conferences/Presentations/Publications
 
