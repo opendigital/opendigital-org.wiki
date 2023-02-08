@@ -1,5 +1,9 @@
 # 0. Updates:
 
+Server got hacked by some Russian foundation.
+People should use server more specially the IronHacks team.
+Everyone who use the Password access to server move to key based for more security.
+
 # 1. Lab Management
 
 # 2. Marketing/website
