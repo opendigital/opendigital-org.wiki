@@ -17,10 +17,8 @@
 
 # 7. Research Grants
 
-- 6M grand due on Feb 29th(Dr. Brunswicker, PI), Human Anatomy, AI.
 
 # 8. PhD Advisory Topics and Requirements and general publication guidelines:
-
 
 # 9. Any More Updates?
 
