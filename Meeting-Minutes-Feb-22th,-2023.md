@@ -12,7 +12,7 @@
 # 4. Software Dev/Github and other tools?
 
 # 5. IronHacks
-
+- Marketing posts on the challenge winners.
 # 6. Conferences/Presentations/Publications
 
 
