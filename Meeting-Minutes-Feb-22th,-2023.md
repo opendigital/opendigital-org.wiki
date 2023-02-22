@@ -23,4 +23,7 @@
 
 # 9. Any More Updates?
 - Jia's work on GAM model.
+
 # 10. Notes and Action Items
+- Sahiti's sharing progress on research work. 
+- Everyone should be planning accordingly to the research's submissions. 
