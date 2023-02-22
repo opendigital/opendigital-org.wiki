@@ -1,5 +1,5 @@
 # 0. Updates:
-- Update on server attack.
+- Server attack is still an agenda. 
 
 # 1. Lab Management
 
