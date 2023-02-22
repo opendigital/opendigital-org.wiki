@@ -1,4 +1,5 @@
 # 0. Updates:
+- Update on server attack.
 
 # 1. Lab Management
 
