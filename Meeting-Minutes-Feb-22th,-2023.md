@@ -5,14 +5,14 @@
 
 
 # 2. Marketing/website
-
+- Feedback on RCODI website, follow-up with members to get feedback. 
 # 3. Research and Learning
 
 
 # 4. Software Dev/Github and other tools?
 
 # 5. IronHacks
-- Marketing posts on the challenge winners.
+- Marketing posts on the challenge winners (work with Manthan & Jia)
 # 6. Conferences/Presentations/Publications
 
 
@@ -22,5 +22,5 @@
 # 8. PhD Advisory Topics and Requirements and general publication guidelines:
 
 # 9. Any More Updates?
-
+- Jia's work on GAM model.
 # 10. Notes and Action Items
