@@ -45,7 +45,7 @@ Notes:
 
 - Send Gift Cards as soon as we get refund.
 - Clean issues.
-
+- Big on-campus event on April 6th: invite faculty to see IronHacks walkthrough.
 # 6. Conferences/Presentations/Publications
 
 - Check the Conferences channel on Teams
