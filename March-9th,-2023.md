@@ -49,7 +49,12 @@ Notes:
 
 # 6. Conferences/Presentations/Publications
 
-- Check the Conferences channel on Teams
+* We talked about HICCS conference coming up June 15, 2023
+* Special issue generative AI
+* Basket of 8 in information systems! 
+* Key software engineering conferences and journals 
+
+# 7. Research Grants
 
 # 7. Research Grants
 
