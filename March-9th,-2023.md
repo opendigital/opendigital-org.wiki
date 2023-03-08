@@ -48,7 +48,7 @@ Notes:
 
 # 6. Conferences/Presentations/Publications
 
-
+- Check the Conferences channel on Teams
 
 # 7. Research Grants
 
