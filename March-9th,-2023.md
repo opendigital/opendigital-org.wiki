@@ -15,6 +15,13 @@
 
 - Look at the project site, and share what needs to be changed or if you want to get your project added in the list.
 
+Notes: 
+* We discussed a range of changes to the website: 
+   * Changes to people: Alumni to be moved, and new people to be added (Jasmin, Sahithi); there will be a brief session today with jia to do that; 
+* Update of projects: Ironhacks (Jia, manthan, Sabine), Guaclytics (Sahithi, Jasmin), Conversation AI (Christopher), UAV (Sabine, Jasmine)
+* Affiliated faculty: Add Santiago de Torres (Jasmine will reach out via email; Sahithi will hell), Christopher will ask Daniel today to provide material
+
+
 # 3. Research and Learning
 
 
