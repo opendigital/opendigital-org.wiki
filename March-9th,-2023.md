@@ -1,5 +1,7 @@
 # 0. Updates:
 
+* Sabine to make request to have lab for us starting May, 2023 as Christopher will be also joining
+
 
 
 # 1. Lab Management
