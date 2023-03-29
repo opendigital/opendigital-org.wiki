@@ -2,7 +2,7 @@
 
 * Lab request starting in May
 * Important research-related news from Dr. Brunswicker
-* Make sure team members know how to access keypass on Box.
+* Make sure team members know how to access keypass on Box. (No sharing via emails or other else)
 * MailChimp Demo
 
 # 1. Lab Management
