@@ -10,13 +10,11 @@
 
 # 2. Marketing/website
 
-- Link to RCODI Template(Box) - [link](https://app.box.com/folder/182171810977/) RCODI_Team->mareting->RCOD Template->PPT-slides
 
 Notes: 
 * We discussed a range of changes to the website: 
-   * Changes to people: Alumni to be moved, and new people to be added (Jasmin, Sahithi); there will be a brief session today with jia to do that; 
-* Update of projects: Ironhacks (Jia, manthan, Sabine), Guaclytics (Sahithi, Jasmin), Conversation AI (Christopher), UAV (Sabine, Jasmine)
-* Affiliated faculty: Add Santiago de Torres (Jasmine will reach out via email; Sahithi will tell), Christopher will ask Daniel today to provide material
+* Update of projects: Ironhacks (Jia, manthan, Sabine), Guaclytics (Sahithi, Jasmine), Conversation AI (Christopher), UAV (Sabine, Jasmine)
+* Affiliated faculty: Add Santiago de Torres (Jasmine will reach out via email; Sahithi will tell = Done!), Christopher will ask Daniel today to provide material
 
 
 # 3. Research and Learning
