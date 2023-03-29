@@ -21,7 +21,7 @@
 * Update of projects: Ironhacks (Jia, manthan, Sabine), Guaclytics (Sahithi, Jasmine), Conversation AI (Christopher), UAV (Sabine, Jasmine)
 * Affiliated faculty: Add Santiago de Torres (Jasmine will reach out via email; Sahithi will tell = Done!), Christopher will ask Daniel today to provide material. 
 - Update faculty bio. 
-- Henry, Changfeng, Esteve, Gerhard, Johann,
+- Henry, Changfeng, Esteve, Gerhard, Johann to Alumni. 
 - Add Daniel, Lu, Darmon, Inseok to faculty list
 
 
