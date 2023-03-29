@@ -22,6 +22,7 @@
 * Affiliated faculty: Add Santiago de Torres (Jasmine will reach out via email; Sahithi will tell = Done!), Christopher will ask Daniel today to provide material. 
 - Update faculty bio. 
 - Henry, Changfeng, Esteve, Gerhard, Johann,
+- Add Daniel, Lu, Darmon, Inseok to faculty list
 
 
 # 3. Research and Learning
