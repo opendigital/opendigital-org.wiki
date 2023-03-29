@@ -11,7 +11,10 @@
 
 # 2. Marketing/website
 
-
+* Template for projects on RCODI 
+- Templates are on Box
+- Need references/publications at the bottom of project page. 
+- Citation style: 
 Notes: 
 * We discussed a range of changes to the website: 
 * Update of projects: Ironhacks (Jia, manthan, Sabine), Guaclytics (Sahithi, Jasmine), Conversation AI (Christopher), UAV (Sabine, Jasmine)
